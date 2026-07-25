@@ -6,7 +6,7 @@
 
 Final project for **BreakThrough Tech AI Studio**, built in partnership with **JPMorgan Chase (JPMC)**. Takes a natural-language investment request and returns an optimized stock portfolio designed to replicate S&P 500 (SPY) performance — combining NLP request parsing, unsupervised ML clustering, and quantitative correlation analysis, all surfaced through an interactive dashboard.
 
-A project presentation video is linked from the BreakThrough Tech AI New York YouTube channel (starting around the 9-minute mark) — pull the actual link from your current README.md and drop it in here.
+
 
 ---
 
